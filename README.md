@@ -1,6 +1,6 @@
 # julia-nbody
 
-[![CI](https://github.com/neubauerlukas207-cell/julia-nbody/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/julia-nbody/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/julia-nbody/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/julia-nbody/actions/workflows/ci.yml)
 
 Gravitační simulace N těles jako Julia balíček `NBody`: tři integrátory (**Euler, Velocity Verlet, RK4**), **Barnes–Hut strom** pro velká N a průběžná kontrola **zachování energie a hybnosti**. Funguje v libovolném počtu rozměrů (quadtree ve 2D, octree ve 3D).
 
